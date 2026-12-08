@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#191b34"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg3)"/>
+  <rect x="36" y="28" width="728" height="424" rx="16" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="28" width="728" height="42" rx="16" fill="#1e293b"/>
+  <circle cx="64" cy="49" r="6" fill="#ef4444"/>
+  <circle cx="84" cy="49" r="6" fill="#f59e0b"/>
+  <circle cx="104" cy="49" r="6" fill="#10b981"/>
+  <text x="134" y="54" fill="#94a3b8" font-family="monospace" font-size="13">odoo-pos / pos_payment_restriction / rule_matrix</text>
+
+  <rect x="60" y="92" width="380" height="336" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="80" y="124" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="15">POS Checkout Rule Criteria</text>
+  <text x="80" y="144" fill="#64748b" font-family="sans-serif" font-size="11">Multi-Store Access Control Engine</text>
+
+  <rect x="80" y="166" width="164" height="52" rx="8" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.6"/>
+  <text x="94" y="189" fill="#818cf8" font-family="sans-serif" font-weight="700" font-size="12">Customer &amp; Country</text>
+  <text x="94" y="206" fill="#94a3b8" font-family="monospace" font-size="10">VIP / Region Match</text>
+
+  <rect x="256" y="166" width="164" height="52" rx="8" fill="#1e293b"/>
+  <text x="270" y="189" fill="#38bdf8" font-family="sans-serif" font-weight="700" font-size="12">Shop &amp; Cashier</text>
+  <text x="270" y="206" fill="#94a3b8" font-family="monospace" font-size="10">Role-Based Guard</text>
+
+  <rect x="80" y="232" width="164" height="52" rx="8" fill="#1e293b"/>
+  <text x="94" y="255" fill="#10b981" font-family="sans-serif" font-weight="700" font-size="12">Product &amp; Category</text>
+  <text x="94" y="272" fill="#94a3b8" font-family="monospace" font-size="10">SKU Whitelist</text>
+
+  <rect x="256" y="232" width="164" height="52" rx="8" fill="#1e293b"/>
+  <text x="270" y="255" fill="#f59e0b" font-family="sans-serif" font-weight="700" font-size="12">Calendar &amp; Amount</text>
+  <text x="270" y="272" fill="#94a3b8" font-family="monospace" font-size="10">Min $50 · Peak Hours</text>
+
+  <rect x="80" y="304" width="340" height="102" rx="8" fill="#131c31" stroke="#334155"/>
+  <text x="96" y="328" fill="#38bdf8" font-family="monospace" font-size="11">def _validate_payment_methods(order):</text>
+  <text x="110" y="348" fill="#cbd5e1" font-family="monospace" font-size="11">rules = self.env['pos.pay.rule'].search(...)</text>
+  <text x="110" y="368" fill="#cbd5e1" font-family="monospace" font-size="11">return [m for m in methods if m.allowed]</text>
+  <text x="110" y="388" fill="#10b981" font-family="monospace" font-size="11"># Unauthorized Tender Blocked ✓</text>
+
+  <rect x="462" y="92" width="278" height="336" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="482" y="124" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="15">Live POS Terminal</text>
+  <rect x="482" y="148" width="238" height="54" rx="10" fill="#10b981" fill-opacity="0.15" stroke="#10b981"/>
+  <text x="500" y="173" fill="#10b981" font-family="sans-serif" font-weight="700" font-size="13">Card / UPI Terminal</text>
+  <text x="500" y="191" fill="#cbd5e1" font-family="monospace" font-size="11">VISIBLE • Rule Passed</text>
+
+  <rect x="482" y="218" width="238" height="54" rx="10" fill="#10b981" fill-opacity="0.15" stroke="#10b981"/>
+  <text x="500" y="243" fill="#10b981" font-family="sans-serif" font-weight="700" font-size="13">Cash Drawer</text>
+  <text x="500" y="261" fill="#cbd5e1" font-family="monospace" font-size="11">VISIBLE • Cashier Auth</text>
+
+  <rect x="482" y="288" width="238" height="54" rx="10" fill="#ef4444" fill-opacity="0.1" stroke="#ef4444" stroke-dasharray="4 3"/>
+  <text x="500" y="313" fill="#f87171" font-family="sans-serif" font-weight="700" font-size="13">Store Credit / Voucher</text>
+  <text x="500" y="331" fill="#94a3b8" font-family="monospace" font-size="11">HIDDEN • Amount &lt; $100</text>
+</svg>

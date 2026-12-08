@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <defs>
+    <linearGradient id="rbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#rbBg)"/>
+  <rect x="36" y="28" width="728" height="424" rx="16" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="28" width="728" height="42" rx="16" fill="#1e293b"/>
+  <circle cx="64" cy="49" r="6" fill="#ef4444"/>
+  <circle cx="84" cy="49" r="6" fill="#f59e0b"/>
+  <circle cx="104" cy="49" r="6" fill="#10b981"/>
+  <text x="134" y="54" fill="#94a3b8" font-family="monospace" font-size="13">roadbuddy / app.py • Python Flask + MySQL + EV Stations API</text>
+
+  <rect x="60" y="92" width="320" height="336" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="80" y="124" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="16">RoadBuddy Assistance</text>
+  <text x="80" y="144" fill="#38bdf8" font-family="monospace" font-size="11">Haversine Geo-Match • OTP Auth • QR</text>
+
+  <rect x="80" y="166" width="280" height="58" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="96" y="191" fill="#38bdf8" font-family="sans-serif" font-weight="700" font-size="13">Mechanic Dispatch (/api/book_now)</text>
+  <text x="96" y="210" fill="#94a3b8" font-family="monospace" font-size="11">Live location ping &amp; booking status</text>
+
+  <rect x="80" y="238" width="280" height="58" rx="10" fill="#1e293b"/>
+  <text x="96" y="263" fill="#10b981" font-family="sans-serif" font-weight="700" font-size="13">EV Charger Finder (/ev_chargers)</text>
+  <text x="96" y="282" fill="#94a3b8" font-family="monospace" font-size="11">Nearest stations via /api/ev_stations</text>
+
+  <rect x="80" y="310" width="280" height="58" rx="10" fill="#1e293b"/>
+  <text x="96" y="335" fill="#818cf8" font-family="sans-serif" font-weight="700" font-size="13">SMTP OTP Verification</text>
+  <text x="96" y="354" fill="#94a3b8" font-family="monospace" font-size="11">Secure user &amp; mechanic onboarding</text>
+
+  <rect x="404" y="92" width="336" height="336" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="426" y="124" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="15">Flask + MySQL Architecture</text>
+  <rect x="426" y="148" width="292" height="72" rx="10" fill="#1e293b"/>
+  <text x="444" y="175" fill="#10b981" font-family="monospace" font-size="12">STATUS: MECHANIC EN ROUTE</text>
+  <text x="444" y="198" fill="#cbd5e1" font-family="monospace" font-size="11">Distance: 2.4 km (Haversine)</text>
+
+  <rect x="426" y="236" width="292" height="168" rx="10" fill="#131c31" stroke="#334155"/>
+  <text x="444" y="264" fill="#38bdf8" font-family="monospace" font-size="11">Flask==2.3.2 · Gunicorn · MySQL</text>
+  <text x="444" y="288" fill="#cbd5e1" font-family="monospace" font-size="11">• Role-based User &amp; Mechanic views</text>
+  <text x="444" y="310" fill="#cbd5e1" font-family="monospace" font-size="11">• QR code &amp; file upload support</text>
+  <text x="444" y="332" fill="#cbd5e1" font-family="monospace" font-size="11">• Email OTP via Python smtplib</text>
+  <text x="444" y="354" fill="#10b981" font-family="monospace" font-size="11">• Production Procfile ready ✓</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#18212f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg5)"/>
+  <rect x="36" y="28" width="728" height="424" rx="16" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="28" width="728" height="42" rx="16" fill="#1e293b"/>
+  <circle cx="64" cy="49" r="6" fill="#ef4444"/>
+  <circle cx="84" cy="49" r="6" fill="#f59e0b"/>
+  <circle cx="104" cy="49" r="6" fill="#10b981"/>
+  <text x="134" y="54" fill="#94a3b8" font-family="monospace" font-size="13">BankManagementSystem.java • Swing + JDBC + MySQL</text>
+
+  <rect x="60" y="92" width="220" height="336" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="80" y="124" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="15">Banking Actions</text>
+  <rect x="80" y="146" width="180" height="42" rx="8" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8"/>
+  <text x="98" y="172" fill="#38bdf8" font-family="sans-serif" font-weight="700" font-size="13">Create Account</text>
+  <rect x="80" y="200" width="180" height="42" rx="8" fill="#1e293b"/>
+  <text x="98" y="226" fill="#e2e8f0" font-family="sans-serif" font-size="13">Deposit Funds</text>
+  <rect x="80" y="254" width="180" height="42" rx="8" fill="#1e293b"/>
+  <text x="98" y="280" fill="#e2e8f0" font-family="sans-serif" font-size="13">Withdraw Funds</text>
+  <rect x="80" y="308" width="180" height="42" rx="8" fill="#1e293b"/>
+  <text x="98" y="334" fill="#e2e8f0" font-family="sans-serif" font-size="13">Balance Inquiry</text>
+  <rect x="80" y="372" width="180" height="34" rx="6" fill="#10b981" fill-opacity="0.15"/>
+  <text x="94" y="394" fill="#10b981" font-family="monospace" font-size="11">JDBC MySQL Connected</text>
+
+  <rect x="304" y="92" width="436" height="336" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <text x="326" y="124" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="15">Account Overview &amp; Transaction Ledger</text>
+  <rect x="326" y="146" width="392" height="74" rx="10" fill="#1e293b"/>
+  <text x="346" y="172" fill="#94a3b8" font-family="monospace" font-size="11">A/C NO: 4009-8821-1042</text>
+  <text x="346" y="200" fill="#10b981" font-family="sans-serif" font-weight="800" font-size="24">Balance: ₹1,24,500.00</text>
+
+  <text x="326" y="252" fill="#94a3b8" font-family="monospace" font-size="11">RECENT JDBC TRANSACTIONS</text>
+  <rect x="326" y="266" width="392" height="40" rx="8" fill="#1e293b"/>
+  <text x="344" y="291" fill="#e2e8f0" font-family="monospace" font-size="12">DEPOSIT      +₹25,000.00    COMMITTED</text>
+  <rect x="326" y="316" width="392" height="40" rx="8" fill="#1e293b"/>
+  <text x="344" y="341" fill="#e2e8f0" font-family="monospace" font-size="12">WITHDRAWAL   -₹5,500.00     COMMITTED</text>
+  <rect x="326" y="366" width="392" height="40" rx="8" fill="#1e293b"/>
+  <text x="344" y="391" fill="#e2e8f0" font-family="monospace" font-size="12">INQUIRY       ₹1,24,500     VERIFIED</text>
+</svg>

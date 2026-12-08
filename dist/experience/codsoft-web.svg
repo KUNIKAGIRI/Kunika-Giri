@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
+  <defs>
+    <linearGradient id="ecBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="url(#ecBg)"/>
+  <rect x="36" y="34" width="648" height="412" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="34" width="648" height="44" rx="18" fill="#1e293b"/>
+  <circle cx="66" cy="56" r="6" fill="#ef4444"/>
+  <circle cx="86" cy="56" r="6" fill="#f59e0b"/>
+  <circle cx="106" cy="56" r="6" fill="#10b981"/>
+  <text x="136" y="61" fill="#94a3b8" font-family="monospace" font-size="13">CodSoft • Web Developer Internship (Jul 2024)</text>
+
+  <rect x="64" y="106" width="188" height="176" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="84" y="138" fill="#38bdf8" font-family="sans-serif" font-weight="700" font-size="15">Portfolio UI</text>
+  <rect x="84" y="156" width="148" height="14" rx="4" fill="#1e293b"/>
+  <rect x="84" y="180" width="110" height="14" rx="4" fill="#1e293b"/>
+  <rect x="84" y="212" width="148" height="46" rx="8" fill="#0b1220"/>
+  <text x="98" y="240" fill="#10b981" font-family="monospace" font-size="11">HTML5 + CSS3</text>
+
+  <rect x="266" y="106" width="188" height="176" rx="12" fill="#111c33" stroke="#818cf8" stroke-opacity="0.45"/>
+  <text x="286" y="138" fill="#818cf8" font-family="sans-serif" font-weight="700" font-size="15">Landing Page</text>
+  <rect x="286" y="156" width="148" height="42" rx="8" fill="#1e293b"/>
+  <rect x="286" y="212" width="148" height="46" rx="8" fill="#0b1220"/>
+  <text x="300" y="240" fill="#38bdf8" font-family="monospace" font-size="11">Responsive Grid</text>
+
+  <rect x="468" y="106" width="188" height="176" rx="12" fill="#111c33" stroke="#10b981" stroke-opacity="0.45"/>
+  <text x="488" y="138" fill="#10b981" font-family="sans-serif" font-weight="700" font-size="15">JS Calculator</text>
+  <rect x="488" y="156" width="148" height="32" rx="6" fill="#0b1220"/>
+  <text x="580" y="177" fill="#f8fafc" font-family="monospace" font-size="13">1,024</text>
+  <rect x="488" y="200" width="148" height="58" rx="8" fill="#1e293b"/>
+  <text x="502" y="234" fill="#e2e8f0" font-family="monospace" font-size="11">DOM &amp; Events</text>
+
+  <rect x="64" y="304" width="592" height="114" rx="12" fill="#111c33" stroke="#334155"/>
+  <text x="86" y="338" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="15">Code Review, Debugging &amp; Remote Agile Collaboration</text>
+  <text x="86" y="366" fill="#94a3b8" font-family="monospace" font-size="12">Structured Git workflows • Senior developer reviews • Task prioritization</text>
+  <text x="86" y="392" fill="#10b981" font-family="monospace" font-size="12">✓ Milestone Deliverables Completed On Schedule</text>
+</svg>
