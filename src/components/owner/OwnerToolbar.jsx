@@ -8,10 +8,16 @@ import {
   Lock,
   SlidersHorizontal,
   Inbox,
+  Cloud,
+  CloudOff,
+  Loader2,
 } from 'lucide-react';
 
 export default function OwnerToolbar({
   unreadCount = 0,
+  syncStatus = 'local-only',
+  cloudConfigured = false,
+  onOpenCloudHelp,
   onOpenInbox,
   onEditProfileAbout,
   onEditAlignment,
@@ -21,14 +27,41 @@ export default function OwnerToolbar({
   onResetAll,
   onLock,
 }) {
+  const isSynced = syncStatus === 'synced' && cloudConfigured;
+  const isSaving = syncStatus === 'saving';
+
   return (
     <div className="owner-bar" role="region" aria-label="Owner editing controls">
       <div className="container owner-bar__inner">
         <div className="owner-bar__status">
           <ShieldCheck size={17} />
           <span>
-            <strong>Owner Mode Active</strong> — Visitors cannot see these controls.
+            <strong>Owner Mode</strong>
           </span>
+
+          <button
+            type="button"
+            className={`sync-pill ${isSynced ? 'sync-pill--ok' : 'sync-pill--local'}`}
+            onClick={onOpenCloudHelp}
+            title="View live sync status & Vercel setup"
+          >
+            {isSaving ? (
+              <>
+                <Loader2 size={13} className="spin-icon" />
+                <span>Syncing...</span>
+              </>
+            ) : isSynced ? (
+              <>
+                <Cloud size={13} />
+                <span>Live Synced</span>
+              </>
+            ) : (
+              <>
+                <CloudOff size={13} />
+                <span>Browser Only · Setup Live Sync</span>
+              </>
+            )}
+          </button>
         </div>
 
         <div className="owner-bar__actions">
@@ -47,7 +80,7 @@ export default function OwnerToolbar({
             onClick={onEditProfileAbout}
           >
             <UserCog size={15} />
-            <span>Edit Home, About &amp; Contact</span>
+            <span>Edit Home &amp; Contact</span>
           </button>
 
           <button

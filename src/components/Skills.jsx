@@ -33,7 +33,7 @@ export default function Skills({
       onChangeSkills((prev) => prev.map((g) => (g.id === editingGroup.id ? groupData : g)));
       showToast('Skill category updated.');
     } else {
-      onChangeSkills((prev) => [...prev, groupData]);
+      onChangeSkills((prev) => [groupData, ...prev]);
       showToast('Added new skill category.');
     }
     setEditingGroup(null);

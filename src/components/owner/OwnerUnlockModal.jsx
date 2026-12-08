@@ -18,7 +18,7 @@ export default function OwnerUnlockModal({ isOpen, onClose, onSuccess }) {
   const handleSubmit = (e) => {
     e.preventDefault();
     if (verifyOwnerPasscode(passcode)) {
-      onSuccess();
+      onSuccess(passcode.trim());
       onClose();
     } else {
       setError('Incorrect owner passcode.');

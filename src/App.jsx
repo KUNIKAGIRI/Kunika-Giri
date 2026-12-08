@@ -21,6 +21,7 @@ import AboutEditorModal from './components/owner/AboutEditorModal';
 import ResumeEditorModal from './components/owner/ResumeEditorModal';
 import LayoutAlignmentModal from './components/owner/LayoutAlignmentModal';
 import MessagesInboxModal from './components/owner/MessagesInboxModal';
+import CloudSyncHelpModal from './components/owner/CloudSyncHelpModal';
 import { useTheme } from './hooks/useTheme';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import { usePortfolioData } from './hooks/usePortfolioData';
@@ -51,7 +52,6 @@ function parsePageFromHash() {
 
 export default function App() {
   const { theme, setTheme, themes } = useTheme();
-  const { data, updateSection, replaceAllData, resetAllData } = usePortfolioData();
 
   const [toast, setToast] = useState('');
   const [isOwner, setIsOwner] = useState(() => isOwnerUnlockedInSession());
@@ -62,6 +62,7 @@ export default function App() {
   const [resumeModalOpen, setResumeModalOpen] = useState(false);
   const [alignmentModalOpen, setAlignmentModalOpen] = useState(false);
   const [inboxModalOpen, setInboxModalOpen] = useState(false);
+  const [cloudHelpOpen, setCloudHelpOpen] = useState(false);
   const [messages, setMessages] = useState(() => {
     try {
       const saved = localStorage.getItem('kunika_portfolio_messages_v1');
@@ -83,8 +84,6 @@ export default function App() {
     }
   }, [messages]);
 
-  useScrollReveal([theme, isOwner, activePage]);
-
   const showToast = useCallback((message) => {
     setToast(message);
     window.clearTimeout(window.__kunikaToastTimer);
@@ -92,6 +91,17 @@ export default function App() {
       setToast('');
     }, 3400);
   }, []);
+
+  const {
+    data,
+    syncStatus,
+    cloudConfigured,
+    updateSection,
+    replaceAllData,
+    resetAllData,
+  } = usePortfolioData({ isOwner, onNotify: showToast });
+
+  useScrollReveal([theme, isOwner, activePage]);
 
   const navigateToPage = useCallback((page) => {
     setActivePage(page);
@@ -150,9 +160,9 @@ export default function App() {
     };
   }, [isOwner, showToast]);
 
-  const handleUnlockSuccess = () => {
+  const handleUnlockSuccess = (passcode) => {
     setIsOwner(true);
-    setOwnerSessionUnlocked(true);
+    setOwnerSessionUnlocked(true, passcode);
     showToast('Owner Mode unlocked. You can now edit any section.');
   };
 
@@ -219,6 +229,9 @@ export default function App() {
       {isOwner && (
         <OwnerToolbar
           unreadCount={messages.length}
+          syncStatus={syncStatus}
+          cloudConfigured={cloudConfigured}
+          onOpenCloudHelp={() => setCloudHelpOpen(true)}
           onOpenInbox={() => setInboxModalOpen(true)}
           onEditProfileAbout={() => setProfileModalOpen(true)}
           onEditAlignment={() => setAlignmentModalOpen(true)}
@@ -396,6 +409,12 @@ export default function App() {
               showToast('Cleared saved messages.');
             }}
             onClose={() => setInboxModalOpen(false)}
+          />
+          <CloudSyncHelpModal
+            isOpen={cloudHelpOpen}
+            cloudConfigured={cloudConfigured}
+            onClose={() => setCloudHelpOpen(false)}
+            onExportSource={handleExportSource}
           />
         </>
       )}
