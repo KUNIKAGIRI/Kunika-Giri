@@ -36,7 +36,12 @@ async function kvGet(kv) {
   if (!res.ok) throw new Error(`KV read failed (${res.status})`);
   const json = await res.json();
   if (!json || json.result === null || json.result === undefined) return null;
-  return typeof json.result === 'string' ? JSON.parse(json.result) : json.result;
+
+  let parsed = json.result;
+  for (let i = 0; i < 3 && typeof parsed === 'string'; i += 1) {
+    parsed = JSON.parse(parsed);
+  }
+  return parsed && typeof parsed === 'object' ? parsed : null;
 }
 
 async function kvSet(kv, payload) {
@@ -46,7 +51,7 @@ async function kvSet(kv, payload) {
       Authorization: `Bearer ${kv.token}`,
       'Content-Type': 'application/json',
     },
-    body: JSON.stringify(JSON.stringify(payload)),
+    body: JSON.stringify(payload),
   });
   if (!res.ok) throw new Error(`KV write failed (${res.status})`);
 }

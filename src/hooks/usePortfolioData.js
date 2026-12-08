@@ -24,7 +24,15 @@ export const DEFAULT_PORTFOLIO_DATA = {
   certifications: INITIAL_CERTIFICATIONS,
 };
 
-function normalizePortfolioPayload(parsed) {
+function normalizePortfolioPayload(rawParsed) {
+  let parsed = rawParsed;
+  for (let i = 0; i < 3 && typeof parsed === 'string'; i += 1) {
+    try {
+      parsed = JSON.parse(parsed);
+    } catch {
+      return DEFAULT_PORTFOLIO_DATA;
+    }
+  }
   if (!parsed || typeof parsed !== 'object') return DEFAULT_PORTFOLIO_DATA;
 
   const mergedExperience = Array.isArray(parsed.experience)
